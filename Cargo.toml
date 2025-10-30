@@ -1,0 +1,25 @@
+[package]
+name = "hyperliquid-rs"
+version = "0.1.0"
+edition = "2024"
+authors = ["happyboy <superhappyboy1995@gmail.com>"]
+description = "Hyperliquid SDK,A wrapper for the Hyperliquid API."
+keywords = ["trade", "crypto", "hyperliquid", "dex", "finance"]
+license = "GPL-3.0"
+readme = "README.md"
+repository = "https://github.com/0xhappyboy/trade-sdk/tree/main/hyperliquid-sdk"
+
+[dependencies]
+tokio = { version = "1.0", features = ["full"] }
+reqwest = { version = "0.11", features = ["json"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+futures-util = "0.3"
+rust-crypto = "0.2"
+hex = "0.4"
+hmac = "0.12"
+sha2 = "0.10"
+serde_repr = "0.1.20"
+tungstenite = "0.28.0"
+chrono = "0.4.42"
+tokio-tungstenite = "0.28.0"
